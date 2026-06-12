@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte - Futuro Sustentável</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to bottom, #e0f7e9, #ffffff);
+            color: #2d3a3a;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #4caf50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        header h1 {
+            font-size: 2em;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #c8f7c5;
+        }
+
+        main {
+            padding: 40px 20px;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        .section-image {
+            width: 100%;
+            max-width: 800px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.5s;
+        }
+
+        .section-image:hover {
+            transform: scale(1.05);
+        }
+
+        .btn-acessibilidade {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #ff9800;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            z-index: 1000;
+        }
+
+        /* Acessibilidade: alternar alto contraste */
+        .high-contrast {
+            background: black !important;
+            color: yellow !important;
+        }
+
+        /* Animações */
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+    </style>
+</head>
+<body>
+    <button class="btn-acessibilidade" onclick="toggleContrast()">Acessibilidade</button>
+
+    <header>
+        <h1>Agro Forte - Futuro Sustentável</h1>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#producao">Produção Sustentável</a>
+            <a href="#meio-ambiente">Meio Ambiente</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre">
+            <h2>Sobre o Agro Forte</h2>
+            <p>O Agro Forte é um projeto que busca o equilíbrio entre produção agrícola eficiente e preservação ambiental.</p>
+            <img src="https://images.unsplash.com/photo-1592928303097-2f567e5b7b59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxfDB8MXxyYW5kb218MHx8ZmFybXxlbnwwfHx8fDE2ODY1NDk5NjA&ixlib=rb-4.0.3&q=80&w=1080" alt="Agricultura Sustentável" class="section-image">
+            <p style="font-size:0.8em;">Fonte da imagem: Unsplash</p>
+        </section>
+
+        <section id="producao">
+            <h2>Produção Sustentável</h2>
+            <p>Investimos em tecnologias que aumentam a produtividade sem degradar o solo ou o ecossistema.</p>
+            <img src="https://images.unsplash.com/photo-1587300453497-0f11b6f3e8f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxfDB8MXxyYW5kb218MHx8ZmFybXxlbnwwfHx8fDE2ODY1NTAwMjI&ixlib=rb-4.0.3&q=80&w=1080" alt="Tecnologia Agrícola" class="section-image">
+            <p style="font-size:0.8em;">Fonte da imagem: Unsplash</p>
+        </section>
+
+        <section id="meio-ambiente">
+            <h2>Preservação do Meio Ambiente</h2>
+            <p>Nosso compromisso é manter florestas, rios e biodiversidade intactos, conciliando crescimento e sustentabilidade.</p>
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxfDB8MXxyYW5kb218MHx8Zm9yZXN0fGVufDB8fHx8MTY4NjU1MDA4Mw&ixlib=rb-4.0.3&q=80&w=1080" alt="Meio Ambiente Preservado" class="section-image">
+            <p style="font-size:0.8em;">Fonte da imagem: Unsplash</p>
+        </section>
+    </main>
+
+    <footer style="background:#4caf50;color:white;text-align:center;padding:20px;">
+        <p>&copy; 2026 Agro Forte - Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+        function toggleContrast() {
+            document.body.classList.toggle('high-contrast');
+        }
+    </script>
+</body>
+</html>
